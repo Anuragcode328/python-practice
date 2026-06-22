@@ -1,0 +1,10 @@
+Exercise 1: List Creation using two lists
+Exercise 2: Remove and add item in a list
+Exercise 3: Slice list into 3 equal chunks and reverse each chunk
+Exercise 4: Count the occurrence of each element from a list
+Exercise 5: Paired Elements from Two Lists as a Set
+Exercise 6: Set Intersection and Removal
+Exercise 7: Subset or Superset of another set
+Exercise 8: Filter List Against Dictionary Values
+Exercise 9: Extract Unique Dictionary Values to List
+Exercise 10: remove duplicates from a list
